@@ -1,4 +1,4 @@
-# math-functions - v0.0.1
+# math-fx - v1.0.0
 
 ## Type aliases
 
@@ -6,7 +6,7 @@
 
 Ƭ **Bounds**: BoundsArray \| [*BoundsObject*](../wiki/Home#boundsobject) \| *string*
 
-Defined in: [Bounds.ts:18](https://github.com/ByDSA/math-functions/blob/846d432/src/Bounds.ts#L18)
+Defined in: [Bounds.ts:18](https://github.com/ByDSA/math-fx/blob/cad38c0/src/Bounds.ts#L18)
 
 ___
 
@@ -23,7 +23,7 @@ Name | Type |
 `b` | *number* |
 `bBound` | BoundType |
 
-Defined in: [Bounds.ts:9](https://github.com/ByDSA/math-functions/blob/846d432/src/Bounds.ts#L9)
+Defined in: [Bounds.ts:9](https://github.com/ByDSA/math-fx/blob/cad38c0/src/Bounds.ts#L9)
 
 ___
 
@@ -43,7 +43,7 @@ Name | Type |
 
 **Returns:** *number* \| *undefined*
 
-Defined in: [Func.ts:2](https://github.com/ByDSA/math-functions/blob/846d432/src/Func.ts#L2)
+Defined in: [Func.ts:2](https://github.com/ByDSA/math-fx/blob/cad38c0/src/Func.ts#L2)
 
 ## Functions
 
@@ -59,7 +59,7 @@ Name | Type |
 
 **Returns:** [*BoundsObject*](../wiki/Home#boundsobject) \| *null*
 
-Defined in: [Bounds.ts:62](https://github.com/ByDSA/math-functions/blob/846d432/src/Bounds.ts#L62)
+Defined in: [Bounds.ts:62](https://github.com/ByDSA/math-fx/blob/cad38c0/src/Bounds.ts#L62)
 
 ___
 
@@ -75,4 +75,4 @@ Name | Type |
 
 **Returns:** [*Func*](../wiki/Home#func)
 
-Defined in: [Polynomial.ts:3](https://github.com/ByDSA/math-functions/blob/846d432/src/Polynomial.ts#L3)
+Defined in: [Polynomial.ts:3](https://github.com/ByDSA/math-fx/blob/cad38c0/src/Polynomial.ts#L3)

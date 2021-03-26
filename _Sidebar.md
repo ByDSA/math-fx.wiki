@@ -1,1 +1,1 @@
-## [math-functions - v0.0.1](../wiki/Home)
+## [math-fx - v1.0.0](../wiki/Home)
